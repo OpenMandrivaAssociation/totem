@@ -18,10 +18,10 @@
 Summary:	Movie player for GNOME
 Name:		totem
 Version:	43.2
-Release:	6
+Release:	7
 License:	GPLv2 with exception
 Group:		Video
-URL:		https://projects.gnome.org/totem/
+URL:		https://gitlab.gnome.org/GNOME/totem
 Source0:	https://ftp.gnome.org/pub/GNOME/sources/%{name}/%{url_ver}/%{name}-%{version}.tar.xz
 #(nl) KDE Solid integration : from mdv svn  soft/mandriva-kde-translation/trunk/solid/
 Source1:	totem-opendvd.desktop
